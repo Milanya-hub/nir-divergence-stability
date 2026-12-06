@@ -1,0 +1,61 @@
+\documentclass{nir-thesis}
+
+\usepackage{amsmath,amssymb}
+\ExecuteBibliographyOptions{sorting=none,doi=true,url=true}
+\addbibresource{references.bib}
+
+% Заполните данные для титульного листа.
+\newcommand{\researchTitle}{Статистическая устойчивость оценки дивергенции: сколько данных нужно для профиля}
+\newcommand{\researchInstitution}{[Название вуза]}
+\newcommand{\researchAuthor}{[ФИО, группа]}
+\newcommand{\researchSupervisor}{[ФИО]}
+\newcommand{\researchYear}{2026}
+
+\hypersetup{pdftitle={\researchTitle}}
+\setcounter{tocdepth}{1}
+\setlength{\emergencystretch}{1em}
+\clubpenalty=10000
+\widowpenalty=10000
+
+\begin{document}
+
+\begin{titlepage}
+    \begin{center}
+        \researchInstitution
+        \vfill
+        {\large\bfseries Научно-исследовательская работа\par}
+        \vspace{1em}
+        {\Large\bfseries \researchTitle\par}
+        \vfill
+    \end{center}
+    \begin{flushright}
+        Автор: \researchAuthor\\
+        Научный руководитель: \researchSupervisor
+    \end{flushright}
+    \vfill
+    \begin{center}
+        \researchYear
+    \end{center}
+\end{titlepage}
+\setcounter{page}{2}
+
+\tableofcontents
+\clearpage
+
+\phantomsection
+\section*{Введение}
+\addcontentsline{toc}{section}{Введение}
+\input{introduction}
+
+\clearpage
+\phantomsection
+\section*{Постановка задачи}
+\addcontentsline{toc}{section}{Постановка задачи}
+\input{problem}
+
+\clearpage
+\begin{sloppypar}
+    \printbibliography[heading=bibintoc,title={Список использованных источников}]
+\end{sloppypar}
+
+\end{document}
